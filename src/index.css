@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* Whole scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Track (background) */
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Scroll thumb */
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    rgba(173, 216, 255, 0.6),
+    rgba(120, 150, 255, 0.8)
+  );
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(120, 150, 255, 0.6);
+}
+
+/* Hover effect */
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    180deg,
+    rgba(200, 230, 255, 0.9),
+    rgba(140, 170, 255, 1)
+  );
+}
+
+::-webkit-scrollbar-thumb {
+  animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 6px rgba(120,150,255,0.4);
+  }
+  to {
+    box-shadow: 0 0 16px rgba(120,150,255,0.9);
+  }
+}
